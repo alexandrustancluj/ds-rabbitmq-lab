@@ -1,8 +1,6 @@
-# ds-rabbitmq-lab
+# Asynchronous Producer–Consumer with RabbitMQ & Docker
 
-# Distributed Systems Lab: Asynchronous Producer–Consumer with RabbitMQ & Docker
-
-## 🎯 Lab Objectives
+## 🎯 Objectives
 In this lab, you will build, run, and observe a decoupled, asynchronous **Producer–Consumer** architecture across multiple Docker containers using **Python (`pika`)** and **RabbitMQ**.
 
 By the end of this lab, you will understand:
