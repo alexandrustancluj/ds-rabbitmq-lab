@@ -119,7 +119,7 @@ Modify the project so that a third sensor and consumer pair runs for **Brașov**
 
 ---
 
-## 🧹 Cleanup (Important!)
+## 🧹 Cleanup
 When you finish the lab:
 1. Press `Ctrl + C` in the terminal running Docker Compose, then remove the containers:
    ```bash
