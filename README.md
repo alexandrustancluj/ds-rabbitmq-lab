@@ -1,4 +1,4 @@
-# Asynchronous Producer–Consumer with RabbitMQ & Docker
+# Asynchronous producer–consumer with RabbitMQ & docker
 
 ## 🎯 Objectives
 In this lab, you will build, run, and observe a decoupled, asynchronous **Producer–Consumer** architecture across multiple Docker containers using **Python (`pika`)** and **RabbitMQ**.
